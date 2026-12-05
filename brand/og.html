@@ -1,0 +1,30 @@
+<!doctype html>
+<!-- Forever Still Music share image source. brand/ is in .vercelignore (never uploaded).
+     Render from C:\WebsiteAudits\_tools:
+       node brand-kit.mjs og <repo>/brand/og.html <repo>/images/og-image.jpg --quality 86
+     Photo: hero-poster.jpg (the hero video's poster frame). Type and colours from the page:
+     Allura title, Cormorant Garamond numbers in gold, Inter tracked labels, #120a0f night. -->
+<html><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400&family=Allura&family=Inter:wght@500&display=block" rel="stylesheet">
+<style>
+  html,body{margin:0;width:1200px;height:630px;overflow:hidden;background:#120a0f}
+  .photo{position:absolute;left:-113px;top:-120px;width:1564px;height:773px;object-fit:cover;filter:saturate(1.04)}
+  .shade{position:absolute;inset:0;background:
+    linear-gradient(to bottom, rgba(18,10,15,.25) 0%, rgba(18,10,15,0) 22%, rgba(18,10,15,0) 44%, rgba(18,10,15,.78) 64%, rgba(18,10,15,.95) 82%),
+    radial-gradient(ellipse 70% 60% at 50% 100%, rgba(18,10,15,.6), rgba(18,10,15,0) 70%)}
+  .copy{position:absolute;left:0;right:0;bottom:46px;text-align:center;color:#f0ebe4}
+  .eyebrow{font:500 22px/1 "Inter",sans-serif;letter-spacing:.3em;padding-left:.3em;text-transform:uppercase;color:#C8A96A}
+  .title{margin-top:6px;font-family:"Allura",cursive;font-size:128px;line-height:1.02;text-shadow:0 2px 26px rgba(0,0,0,.55)}
+  .stats{margin-top:6px;display:flex;justify-content:center;gap:34px;align-items:baseline}
+  .stats b{font:300 40px/1 "Cormorant Garamond",serif;color:#C8A96A}
+  .stats span{font:500 22px/1 "Inter",sans-serif;letter-spacing:.2em;text-transform:uppercase;color:#cbbfb6;margin-left:10px}
+  .stats i{width:1px;height:28px;background:rgba(200,169,106,.4);align-self:center}
+</style></head><body>
+  <img class="photo" src="../hero-poster.jpg" alt="">
+  <div class="shade"></div>
+  <div class="copy">
+    <div class="eyebrow">Chrissy Schroer · Independent Artist</div>
+    <div class="title">Forever Still Music</div>
+    <div class="stats"><div><b>41</b><span>Songs</span></div><i></i><div><b>50K+</b><span>Plays</span></div><i></i><div><b>$0</b><span>Ads</span></div></div>
+  </div>
+</body></html>
