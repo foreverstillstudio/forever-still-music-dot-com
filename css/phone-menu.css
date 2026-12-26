@@ -1,0 +1,20 @@
+/* Phone menu for the pages that had none (about, album, contact, creator-edition,
+   story-collection) and the site header on /music. Colours come from each page's :root. */
+.phone-menu__open { display: none; position: fixed; top: 22px; right: 20px; z-index: 150; width: 44px; height: 44px; padding: 10px; flex-direction: column; justify-content: center; gap: 6px; cursor: pointer; border: 1px solid var(--rule); background: rgba(18,10,15,0.7); }
+.phone-menu__open span { display: block; height: 1px; background: var(--text); }
+.phone-menu { display: none; position: fixed; top: 0; right: 0; z-index: 200; width: min(320px, 85vw); height: 100vh; height: 100dvh; overflow-y: auto; flex-direction: column; gap: 4px; padding: 72px 40px 32px; background: var(--bg-warm, #241218); transform: translateX(100%); visibility: hidden; transition: transform 0.35s ease, visibility 0.35s; }
+.phone-menu.open { transform: none; visibility: visible; }
+.phone-menu a { font-family: var(--font-sans); font-size: 13px; font-weight: 500; letter-spacing: 0.14em; text-transform: uppercase; color: var(--text-soft); padding: 12px 0; border-bottom: 1px solid var(--rule); }
+.phone-menu a:hover { color: var(--gold); }
+.phone-menu__close { position: absolute; top: 14px; right: 18px; width: 44px; height: 44px; background: none; border: 0; color: var(--text-soft); font-size: 20px; cursor: pointer; }
+.site-nav { display: flex; align-items: center; justify-content: space-between; padding: 16px 0; }
+.site-nav__logo img { display: block; width: 90px; height: 90px; }
+.site-nav__links { display: flex; gap: clamp(14px, 1.9vw, 24px); list-style: none; }
+.site-nav__links a { font-family: var(--font-sans); font-size: 11px; font-weight: 500; letter-spacing: 0.16em; text-transform: uppercase; color: var(--text-soft); transition: color 0.2s ease; }
+.site-nav__links a:hover { color: var(--gold); }
+@media (max-width: 900px) {
+  .phone-menu__open, .phone-menu { display: flex; }
+  .site-nav__links { display: none; }
+  .nav__inner > .nav__cta, .nav__inner > .btn { display: none; }
+}
+@media (prefers-reduced-motion: reduce) { .phone-menu { transition: none; } }

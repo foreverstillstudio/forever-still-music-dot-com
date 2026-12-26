@@ -3,6 +3,28 @@
   "outputDirectory": ".",
   "framework": null,
   "cleanUrls": true,
+  "redirects": [
+    {
+      "source": "/listen",
+      "destination": "/music",
+      "permanent": false
+    },
+    {
+      "source": "/samples",
+      "destination": "/sampler",
+      "permanent": false
+    },
+    {
+      "source": "/shop",
+      "destination": "/#offer",
+      "permanent": false
+    },
+    {
+      "source": "/beauty",
+      "destination": "https://foreverstillbeauty.com/beauty.html",
+      "permanent": false
+    }
+  ],
   "headers": [
     {
       "source": "/(.*)",
