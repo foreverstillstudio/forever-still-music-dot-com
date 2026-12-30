@@ -118,6 +118,9 @@
     /* ── Reset & Base ──────────────────────────────────────────── */
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 
+    /* stand-ins sized like the web fonts, so text doesn't jump when they arrive */
+    @font-face { font-family: 'Cormorant Fallback'; src: local('Georgia'), local('Times New Roman'), local('Liberation Serif'); size-adjust: 88.1%; ascent-override: 104.88%; descent-override: 32.58%; line-gap-override: 0%; }
+    @font-face { font-family: 'Inter Fallback'; src: local('Arial'), local('Helvetica'), local('Roboto'), local('Liberation Sans'); size-adjust: 107%; ascent-override: 90.54%; descent-override: 22.52%; line-gap-override: 0%; }
     :root {
       --bg:          #120a0f;
       --bg-soft:     #1a0d14;
@@ -131,11 +134,11 @@
       --text-soft:   #cbbfb6;
       --rule:        rgba(200, 169, 106, 0.18);
 
-      --font-display: 'Cormorant Garamond', Georgia, serif;
+      --font-display: 'Cormorant Garamond', 'Cormorant Fallback', Georgia, serif;
       --font-serif:   'Playfair Display', Georgia, serif;
       --font-body:    'Libre Baskerville', Georgia, serif;
       --font-script:  'Allura', cursive;
-      --font-sans:    'Inter', system-ui, sans-serif;
+      --font-sans:    'Inter', 'Inter Fallback', system-ui, sans-serif;
 
       --max-w: 1100px;
       --section-gap: 120px;
